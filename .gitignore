@@ -1,0 +1,19 @@
+# Build results
+bin/
+obj/
+
+# Visual Studio generated files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet packages
+packages/
+*.nupkg
+
+# Others
+[Tt]humbs.db
+*.log
+
